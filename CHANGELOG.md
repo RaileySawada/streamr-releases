@@ -6,6 +6,14 @@ For installers and version-specific notes, visit **[Releases](../../releases)**.
 
 ---
 
+## 0.1.5 · Desktop polish and responsiveness
+
+- Refined the desktop shell, light and dark surfaces, compact selection fields, search, Settings, and About.
+- Refreshed the player and episode queue while preserving fullscreen playback continuity.
+- Refined library charts and the fixed-size daily activity heatmap.
+- Reduced repeated catalog and library work, bounded mounted cards in large lists, and sized visible artwork.
+- Reduced scrolling and playback UI updates; fixed carousel icon alignment.
+
 ## 0.1.4 · A cleaner app and viewing journal
 
 - Removed the custom title panel, sidebar search entry, and duplicate topbar library button; moved the Streamr logo to the sidebar.
